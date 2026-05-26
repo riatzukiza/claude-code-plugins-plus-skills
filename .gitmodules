@@ -1,0 +1,3 @@
+[submodule "plugins/skill-enhancers/axiom"]
+	path = plugins/skill-enhancers/axiom
+	url = https://github.com/CharlesWiltgen/Axiom.git
